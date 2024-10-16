@@ -28,8 +28,8 @@ Challenges will be stored in a database by UUID, and logically be a blob with th
 {
     "id": UUID,
     "description": string,
-    "owners": List<RiotPUUID>,
-    "participants": List<RiotPUUID>,
+    "owners": List<User>,
+    "participants": List<User>,
     "ruleset": Ruleset,  # which is itself basically just a List<Rule>
     "begin": Optional<datetime>,
     "end": Optional<datetime>    
