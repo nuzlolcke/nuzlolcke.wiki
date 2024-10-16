@@ -1,6 +1,6 @@
 # Challenges
 
-A "Challenge" is the single atomic unit referring to a series of games played under a given [[Ruleset | TDD: Ruleset]]. Challenges have a handful of logical components:
+A "Challenge" is the single atomic unit referring to a series of games played under a given [[Ruleset | TDD: Rulesets]]. Challenges have a handful of logical components:
 
 1. A list of users that "own" the challenge
 2. A list of users participating in the challenge
