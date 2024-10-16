@@ -1,12 +1,6 @@
 # Rulesets
 
-A Ruleset is a predefined set of rules enforced by the challenge run. Consider the following rules:
-
-* When a player loses with a champion, that champion is no longer allowed to be played in the Challenge
-* When a player dies a total of X times with a champion, that champion is no longer allowed to be played in the Challenge
-* Players must choose a single champion to play in every game until it is eliminated
-* Players have a roster of size N they can choose between
-* Players have a roster of size N they can choose between, and replenish that roster as champions rotate out of it
+A Ruleset is a predefined set of [[Rules | TDD: Rules]] enforced by the challenge run.
 
 Any Ruleset will be a subset of the supported rules, for instance a player and their friends might decide to do a run that contains:
 
